@@ -1,0 +1,36 @@
+Find the divs with data-field-entry-id=
+
+Find the first label text under it that is the question title using breadth first search
+Also could be addition of:
+
+<div class="_description_1e3gg_48 ashby-application-form-question-description"></div>
+<div class="_description_1e3gg_48 ashby-application-form-question-description"></div>
+
+yesno option:
+<div class="_container_1svni_28 _yesno_1e3gg_148"></div>
+<div class="_container_1svni_28 _yesno_1e3gg_148"></div>
+<div class="_container_1svni_28 _yesno_1e3gg_148 "></div>
+<div class="_container_1svni_28 _yesno_1e3gg_148 "></div>
+
+textareas:
+<textarea class="_input_zf0lr_28 _input_1e3gg_32" id="e48e27e9-0032-476c-b3cc-11796189d3fb" 
+name="e48e27e9-0032-476c-b3cc-11796189d3fb" placeholder="Type here..." required="" rows="4">
+</textarea>
+
+<div class="_inputContainer_d7ago_28"></div>
+<input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" 
+class="_input_d7ago_28" placeholder="Start typing..." role="combobox" value="">
+
+<input class="_input_80epu_28 _input_1e3gg_32" id="5b111f8c-14fc-48e2-85b9-d1d4b6259cde" 
+name="5b111f8c-14fc-48e2-85b9-d1d4b6259cde" placeholder="Type here..." required="" type="text" 
+value="">
+
+<input class="_input_80epu_28 _input_1e3gg_32" id="_systemfield_email" name="_systemfield_email" 
+placeholder="hello@example.com..." required="" type="email" value="">
+
+<input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" 
+class="_input_d7ago_28" placeholder="Start typing..." role="combobox" value="">
+
+MultiSelect options:
+<div class="_option_1258i_34 false"></div>
+<div class="_option_1258i_34"></div> if like this that means multivalue selectable.

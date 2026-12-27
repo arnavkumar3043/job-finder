@@ -1,0 +1,23 @@
+https://job-boards.greenhouse.io/embed/job_board?for=coinbase
+
+https://job-boards.greenhouse.io/embed/job_board?for=stripe
+https://job-boards.greenhouse.io/stripe -> Redirects to stripe website
+
+These two won't show up normally.
+
+Normally shows up as:
+https://careers.airbnb.com/positions/7732569/
+https://stripe.com/jobs/listing/account-executive-enterprise-grower/7993151
+We can use normal API but it will redirect use to the other ones. No easy way to figure out the new url.
+
+
+------------------------------------------------
+For all greenhouse ones including the embed one:
+f"https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs". This works even for stripe, 
+and then in that we get an absolute url and a id that we can use. Just run a get request on that it'll redirect and they try to parse the html.
+
+Therefore we just need more regex for embed ones. For example for this:
+https://job-boards.greenhouse.io/embed/job_board?for=stripe if the next thing is embed then look for in the rest of the string 
+job_board?for=(capture until punctuation mark)
+
+We can get the following: first_published, job_title, location , can't get salary

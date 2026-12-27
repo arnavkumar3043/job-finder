@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:17
+    restart: always
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: ${DB_Password:?Set DB_Password in .env}
+      POSTGRES_DB: mydatabase
+    ports:
+      - "5432:5432"
+    # This command installs pgvector every time the container starts
+    command: >
+      bash -c "apt-get update && apt-get install -y postgresql-17-pgvector && 
+      docker-entrypoint.sh postgres"
+
+volumes:
+  postgres_data:

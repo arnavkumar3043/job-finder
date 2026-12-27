@@ -1,0 +1,27 @@
+Questions are identified as:
+'<li class="application-question"></li>'
+<li class="application-question custom-question"></li>'
+ignore: 
+'<li class="application-question resume"></li>'
+Inside of these questions:
+
+They also have labels which will be the id in our case as:
+<div class="application-label"></div>
+
+Each one has question as: <div class="application-field"></div>'
+
+Inside of these there are
+
+'<div class="application-dropdown"></div>'<select name="opportunityLocationId" class="opportunity-location"
+ data-qa="opportunity-location-select"></select>'
+
+ '<input type="text" data-qa="name-input" name="name" required="" style="">'
+
+ '<ul data-qa="candidatePronounsCheckboxes" id="candidatePronounsCheckboxes"></ul>' ->difficult
+ '<div class="column-wrapper"></div>' -> difficult to do but seems to be optional so skiop
+
+ '<ul data-qa="multiple-choice"></ul>' ->visible
+ '<ul data-qa="checkboxes"></ul>' ->visible
+
+ '<textarea class="card-field-input" name="cards[8c398a85-86c4-435c-9a87-fe9774dfbab6][field0]" 
+ required="required"></textarea>'

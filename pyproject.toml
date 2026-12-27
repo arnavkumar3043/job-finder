@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my_builder_project"
+version = "0.1.0"
+description = "A clean way to manage my builder tools"
+authors = [{name = "Your Name"}]
+# Add any external libraries you use here (e.g., "requests", "pandas")
+dependencies = []
+
+[tool.setuptools]
+# This tells Python to treat the current directory as the source of packages
+package-dir = {"" = "."}

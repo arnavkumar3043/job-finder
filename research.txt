@@ -1,0 +1,32 @@
+This might be useful: https://www.reddit.com/r/chrome_extensions/comments/1pa1lz0/i_made_a_chrome_extension_that_makes_the/
+
+JobWizard
+
+-Doesn't tailor your resume to the job for you.
+Workday, Greenhouse, Lever, Ashby, iCIMS, SmartRecruiters, Oracle Taleo, LinkedIn Easy Apply.
+-Tailers your cover letter tho.
+-Doesn't get you the job though.
+
+OwlApply
+It works on Workday, Greenhouse, Lever, Ashby, iCIMS, SmartRecruiters, BambooHR, JazzHR, BreezyHR, JobScore, 
+and 30+ other ATS systems, covering roughly 85% of job postings at mid-to-large companies in the US and Europe.
+
+Doesn't find the job for you. Generates cover Letter doesn't generate resume
+
+Simplify Copilot
+
+Workday, Greenhouse, iCIMS, Taleo, Avature, Lever, and SmartRecruiters, just to name a few.
+Works well probably a target of what this one wants to be. 
+
+Must find the job ourselves.
+
+Jobright AI
+
+Really good too, but you can't see the jobs being applied to.
+Finds the job itself, but no human in the loop. Weird website with no demo.
+
+rtvr.ai
+Interesting technical details: https://www.rtrvr.ai/blog/rtrvr-ai-privacy-security-how-we-handle-your-data
+Doesn't apply
+
+loopCV
